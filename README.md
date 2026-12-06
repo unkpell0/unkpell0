@@ -45,12 +45,12 @@ Learning by shipping - every project is built to be demoable, not just gradeable
 ## Recent Activity
 
 <!-- AUTO:ACTIVITY:START -->
+- Dec 4, 2026: pushed 1 commit to [unkpell0/PBO_SKILLBRIDGE](https://github.com/unkpell0/PBO_SKILLBRIDGE).
 - Dec 2, 2026: pushed 1 commit to [HaikalMaghsin/SkillBridge](https://github.com/HaikalMaghsin/SkillBridge).
 - Dec 1, 2026: pushed 1 commit to [unkpell0/PBO_SKILLBRIDGE](https://github.com/unkpell0/PBO_SKILLBRIDGE).
 - Nov 27, 2026: created a branch in [unkpell0/PBO_SKILLBRIDGE](https://github.com/unkpell0/PBO_SKILLBRIDGE).
 - Nov 8, 2026: created a branch in [HaikalMaghsin/SkillBridge](https://github.com/HaikalMaghsin/SkillBridge).
 - Nov 8, 2026: pushed 1 commit to [HaikalMaghsin/SkillBridge](https://github.com/HaikalMaghsin/SkillBridge).
-- Nov 8, 2026: merged pull request [#8](https://github.com/HaikalMaghsin/SkillBridge) in [HaikalMaghsin/SkillBridge](https://github.com/HaikalMaghsin/SkillBridge).
 <!-- AUTO:ACTIVITY:END -->
 
 ---
